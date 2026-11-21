@@ -1,0 +1,129 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Care Hospital</title>
+</head>
+
+<body bgcolor="#EAF6F6" text="#263746">
+
+    <header>
+        <center>
+            <h1>
+                <font color="#007C91">CITY CARE HOSPITAL</font>
+            </h1>
+            
+            <p>Quality Healthcare | Experienced Doctors | Better Life</p>
+        </center>
+    </header>
+
+    <nav bgcolor="#07545E">
+        <center>
+            <h3>
+                <a href="#home">Home</a> |
+                <a href="#services">Services</a> |
+                <a href="#doctors">Doctors</a> |
+                <a href="#appointment">Appointment</a>
+            </h3>
+        </center>
+    </nav>
+
+    <main>
+
+        <section id="home" bgcolor="#FFFFFF">
+            <h2><font color="#007C91">Welcome to City Care Hospital</font></h2>
+            
+        </section>
+
+        <hr color="#007C91">
+
+        <section id="services">
+            <h2><font color="#007C91">Our Medical Services</font></h2>
+            <ul>
+                <li><font color="#16803C">General Checkup</font></li>
+                <li><font color="#16803C">Cardiology</font></li>
+                <li><font color="#16803C">Dental Care</font></li>
+                <li><font color="#16803C">Emergency Services</font></li>
+                <li><font color="#16803C">Child Care</font></li>
+            </ul>
+        </section>
+        <hr color="#007C91">
+        <section id="doctors">
+            <h2><font color="#007C91">Our Doctors</font></h2>
+            <article>
+                <h3><font color="#D97706">Dr. Rahul Sharma</font></h3>
+                <p>Specialization: Cardiologist</p>
+            </article>
+            <article>
+                <h3><font color="#D97706">Dr. Priya Reddy</font></h3>
+                <p>Specialization: Dentist</p>
+            </article>
+            <article>
+                <h3><font color="#D97706">Dr. Arjun Kumar</font></h3>
+                <p>Specialization: General Physician</p>
+            </article>
+        </section>
+        <hr color="#007C91">
+        <section id="appointment">
+            <h2><font color="#007C91">Patient Appointment Form</font></h2>
+            <p>Fill in the details below to book your appointment.</p>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend><font color="#007C91">Patient Details</font></legend>
+                    <label for="name">Patient Name:</label><br>
+                    <input type="text" id="name" name="name"
+                           autocomplete="name" required>
+                    <br><br>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required>
+                    <br><br>
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone"
+                           pattern="[0-9]{10}"
+                           title="Enter a 10-digit phone number"
+                           required>
+                    <br><br>
+                    <label for="age">Age:</label><br>
+                    <input type="number" id="age" name="age"
+                           min="1" max="120" required>
+                    <br><br>
+                    <label for="department">Select Department:</label><br>
+                    <select id="department" name="department" required>
+                        <option value="">Choose Department</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="dental">Dental Care</option>
+                        <option value="general">General Medicine</option>
+                        <option value="child">Child Care</option>
+                    </select>
+                    <br><br>
+                    <label for="date">Appointment Date:</label><br>
+                    <input type="date" id="date" name="date" required>
+                    <br><br>
+                    <label for="message">Additional Information:</label><br>
+                    <textarea id="message" name="message"
+                              rows="4" cols="30"></textarea>
+                    <br><br>
+                    <input type="submit" value="Book Appointment">
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <hr color="#007C91">
+    <footer>
+        <center>
+            <h3><font color="#007C91">City Care Hospital</font></h3>
+            <p>Contact: 9876543210</p>
+            <p>Email: citycare@example.com</p>
+            <p><font color="#07545E">
+                &copy; 2026 City Care Hospital. All Rights Reserved.
+            </font></p>
+        </center>
+    </footer>
+</body>
+</html>
+

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="University Student Activity Management Portal">
+    <title>CampusConnect - Student Portal</title>
+</head>
+
+<body style="background-color:#eef4fb; color:#3c80d3; font-family:Arial; margin:0;">
+
+    <!-- Header -->
+    <header style="background-color:#1cc9e0; color:white; padding:25px; text-align:center;">
+        <h1 style="font-size:35px;">CampusConnect</h1>
+       
+        <nav style="padding:15px;">
+            <a href="#home" style="color:white; margin:15px;">Home</a>
+            <a href="#events" style="color:rgb(124, 128, 232); margin:15px;">Events</a>
+            <a href="#activities" style="color:white; margin:15px;">Activities</a>
+            <a href="#registration" style="color:white; margin:15px;">Registration</a>
+        </nav>
+    </header>
+
+    <main>
+
+        
+        <section id="home" style="background-color:#d6e9ff; padding:30px; text-align:center;">
+            <h2 style="color:#000000;">Welcome to CampusConnect!</h2>
+            <p>Explore university events, participate in activities,
+            develop your skills and connect with other students.</p>
+        </section>
+
+        <!-- Events -->
+        <section id="events" style="padding:25px;">
+            <h2 style="color:#173b68; text-align:center;">Upcoming Events</h2>
+
+            <article style="background-color:white; padding:20px; margin:15px; border-left:6px solid #2878b5;">
+                <h3 style="color:#2878b5;">Campus Hackathon</h3>
+                <p><b>Date:</b> 25 November 2026</p>
+                <p>Participate in coding challenges and showcase your skills.</p>
+            </article>
+
+            <article style="background-color:white; padding:20px; margin:15px; border-left:6px solid #22a06b;">
+                <h3 style="color:#22a06b;">Culture Fest</h3>
+                <p><b>Date:</b> 28 November 2026</p>
+                <p> music, dance, art and cultural activities.</p>
+            </article>
+
+            <article style="background-color:white; padding:20px; margin:15px; border-left:6px solid #e69b26;">
+                <h3 style="color:#e9bb7a;">Sports Meet</h3>
+                <p><b>Date:</b> 3 December 2026</p>
+                <p>Participate in exciting sports competitions.</p>
+            </article>
+        </section>
+
+        <!-- Activities -->
+        <section id="activities" style="background-color:#dcecf8; padding:25px;">
+            <h2 style="color:#173b68; text-align:center;">University Activities</h2>
+
+            <article style="background-color:white; padding:15px; margin:15px;">
+                <h3 style="color:#2878b5;">Technical Clubs</h3>
+                <p>Learn programming, robotics and new technologies.</p>
+            </article>
+
+            <article style="background-color:white; padding:15px; margin:15px;">
+                <h3 style="color:#2878b5;">Cultural Activities</h3>
+                <p>Participate in dance, music and cultural programs.</p>
+            </article>
+
+            <article style="background-color:white; padding:15px; margin:15px;">
+                <h3 style="color:#2878b5;">Sports Activities</h3>
+                <p>Join sports competitions and fitness programs.</p>
+            </article>
+
+            <aside style="background-color:#fff2cc; padding:15px; margin:15px; border-left:5px solid #e6a700;">
+                <h3 style="color:#805500;">Important Notice</h3>
+                <p>Students must carry their university ID cards when attending registered events.</p>
+            </aside>
+        </section>
+
+        <!-- Registration -->
+        <section id="registration" style="padding:30px;">
+            <h2 style="color:#173b68; text-align:center;">Student Registration Form</h2>
+
+            <form action="#" method="post"
+                  style="background-color:white; padding:25px; max-width:650px; margin:auto; border:2px solid #c5d8eb;">
+
+                <fieldset style="border:1px solid #2878b5; padding:20px;">
+                    <legend style="color:#173b68;"><b>Personal Information</b></legend>
+
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name" required><br><br>
+
+                    <label for="studentid">Student ID:</label><br>
+                    <input type="text" id="studentid" name="studentid" required><br><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone"><br><br>
+
+                    <label for="department">Department:</label><br>
+                    <select id="department" name="department" required>
+                        <option value="">Select Department</option>
+                        <option>Computer Science</option>
+                        <option>Electronics</option>
+                        <option>Mechanical</option>
+                        <option>Civil</option>
+                        <option>Business Administration</option>
+                    </select>
+                </fieldset>
+
+                <br>
+
+                <fieldset style="border:1px solid #2878b5; padding:20px;">
+                    <legend style="color:#173b68;"><b>Academic Information</b></legend>
+
+                    <p>Year of Study:</p>
+
+                    <input type="radio" id="first" name="year" value="First Year" required>
+                    <label for="first">First Year</label><br>
+
+                    <input type="radio" id="second" name="year" value="Second Year">
+                    <label for="second">Second Year</label><br>
+
+                    <input type="radio" id="third" name="year" value="Third Year">
+                    <label for="third">Third Year</label><br>
+
+                    <input type="radio" id="fourth" name="year" value="Fourth Year">
+                    <label for="fourth">Fourth Year</label>
+                </fieldset>
+
+                <br>
+
+                <fieldset style="border:1px solid #2878b5; padding:20px;">
+                    <legend style="color:#173b68;"><b>Activity Interests</b></legend>
+
+                    <input type="checkbox" id="tech" name="interest" value="Technology">
+                    <label for="tech">Technology</label><br>
+
+                    <input type="checkbox" id="sports" name="interest" value="Sports">
+                    <label for="sports">Sports</label><br>
+
+                    <input type="checkbox" id="culture" name="interest" value="Culture">
+                    <label for="culture">Cultural Activities</label><br>
+
+                    <input type="checkbox" id="volunteer" name="interest" value="Volunteering">
+                    <label for="volunteer">Volunteering</label>
+                </fieldset>
+
+                <br>
+
+                <fieldset style="border:1px solid #2878b5; padding:20px;">
+                    <legend style="color:#173b68;"><b>Event Registration</b></legend>
+
+                    <label for="event">Select Event:</label><br>
+                    <select id="event" name="event" required>
+                        <option value="">Choose an Event</option>
+                        <option>Campus Hackathon</option>
+                        <option>Culture Fest</option>
+                        <option>Sports Meet</option>
+                    </select><br><br>
+
+                    <label for="comments">Additional Comments:</label><br>
+                    <textarea id="comments" name="comments" rows="5" cols="40"
+                    placeholder="Enter your comments here"></textarea><br><br>
+
+                    <input type="checkbox" id="confirm" name="confirm" required>
+                    <label for="confirm">I confirm that the information is correct.</label>
+                    <br><br>
+
+                    <input type="submit" value="Register"
+                    style="background-color:#173b68; color:white; padding:12px 25px; border:none; cursor:pointer;">
+
+                    <input type="reset" value="Clear Form"
+                    style="background-color:#d9534f; color:white; padding:12px 25px; border:none; cursor:pointer;">
+                </fieldset>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer style="background-color:#173b68; color:white; text-align:center; padding:20px;">
+        <p>&copy; 2026 CampusConnect University</p>
+        <p>All Rights Reserved.</p>
+        <a href="#home" style="color:#ffcf70;">Back to Top</a>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+*{
+    margin:100;
+    padding:200;
+    box-sizing: border-box;
+}
+h1{
+        color:rgb(63, 194, 203);}
+       #heading{
+        color:aquamarine;
+       }
+        h2,p{
+  text-align: center;
+  color: red;
+}
+h3+p{
+    color:blueviolet;
+}
+p {
+    color: blue;
+}
+
+/* Class selector - higher than element selector */
+.text {
+    color: green;
+}
+
+/* ID selector - higher than class selector */
+#para {
+    color: red;
+}

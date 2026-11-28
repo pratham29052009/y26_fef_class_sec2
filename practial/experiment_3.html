@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickBite — Responsive Food Ordering &amp; Restaurant Discovery</title>
+  <link rel="stylesheet" href="Experiment_3style.css" />
+</head>
+<body>
+  <!-- Flexbox Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#" class="brand">
+        <span class="brand-mark">QB</span>
+        <span>QuickBite</span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#testing-notes">Test Matrix</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-btn" id="cartBtn">
+          Cart (<span id="cartCount">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & Search -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Discover local restaurants &amp; order fresh meals</h1>
+        <p>Filter by cuisine category, search dishes, and see how cards adapt via CSS Grid, Flexbox, media queries, and container queries.</p>
+        <form class="search-form" id="searchForm">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search by restaurant, dish, or cuisine..."
+            aria-label="Search restaurants or dishes"
+          />
+          <button type="submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Category Filter Strip (Flexbox) -->
+    <section id="categories" class="container section-block">
+      <h2 class="section-heading">Food Categories</h2>
+      <div class="category-list" role="tablist" aria-label="Food categories">
+        <button type="button" class="category-chip active" data-category="All">All</button>
+        <button type="button" class="category-chip" data-category="Biryani">Biryani</button>
+        <button type="button" class="category-chip" data-category="Pizza">Pizza</button>
+        <button type="button" class="category-chip" data-category="Burgers">Burgers</button>
+        <button type="button" class="category-chip" data-category="South Indian">South Indian</button>
+        <button type="button" class="category-chip" data-category="Asian">Asian</button>
+        <button type="button" class="category-chip" data-category="Healthy">Healthy</button>
+      </div>
+    </section>
+
+    <!-- Restaurant Grid (6+ Cards using CSS Grid + Container Queries) -->
+    <section id="restaurants" class="container section-block">
+      <div class="section-header-row">
+        <h2 class="section-heading">Popular Restaurants</h2>
+        <span id="resultCount" class="result-count">6 restaurants</span>
+      </div>
+
+      <div class="restaurant-grid" id="restaurantGrid">
+        <!-- Card 1 -->
+        <div class="card-query-wrapper">
+          <article class="restaurant-card" data-category="Biryani" data-name="Spice Route Biryani Hyderabadi Kebabs">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80" alt="Hyderabadi Dum Biryani" />
+              <span class="badge-offer">20% OFF</span>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Spice Route Biryani</h3>
+                <span class="rating">★ 4.5</span>
+              </div>
+              <p class="cuisine">Biryani • Hyderabadi • Kebabs</p>
+              <div class="card-footer">
+                <span>25–30 min • ₹350 for two</span>
+                <button type="button" class="add-btn" data-item="Spice Route Biryani">Add +</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card-query-wrapper">
+          <article class="restaurant-card" data-category="Pizza" data-name="Crust & Hearth Pizzeria Italian Wood-Fired Pizza">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Wood-fired Margherita Pizza" />
+              <span class="badge-offer">FREE DELIVERY</span>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Crust &amp; Hearth Pizzeria</h3>
+                <span class="rating">★ 4.6</span>
+              </div>
+              <p class="cuisine">Pizza • Italian • Garlic Bread</p>
+              <div class="card-footer">
+                <span>30–35 min • ₹500 for two</span>
+                <button type="button" class="add-btn" data-item="Margherita Pizza">Add +</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card-query-wrapper">
+          <article class="restaurant-card" data-category="Burgers" data-name="Smash & Stack Burgers Gourmet Fries">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Double Cheeseburger" />
+              <span class="badge-offer">FLAT ₹75 OFF</span>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Smash &amp; Stack Burgers</h3>
+                <span class="rating">★ 4.3</span>
+              </div>
+              <p class="cuisine">Burgers • American • Shakes</p>
+              <div class="card-footer">
+                <span>20–25 min • ₹300 for two</span>
+                <button type="button" class="add-btn" data-item="Double Smash Burger">Add +</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card-query-wrapper">
+          <article class="restaurant-card" data-category="South Indian" data-name="Dakshin Tiffin Room Masala Dosa Idli">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80" alt="Crispy Masala Dosa" />
+              <span class="badge-offer">15% OFF</span>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Dakshin Tiffin Room</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p class="cuisine">South Indian • Dosa • Filter Coffee</p>
+              <div class="card-footer">
+                <span>15–20 min • ₹200 for two</span>
+                <button type="button" class="add-btn" data-item="Ghee Roast Dosa">Add +</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card-query-wrapper">
+          <article class="restaurant-card" data-category="Asian" data-name="Wok & Roll Express Noodles Dim Sum Chinese">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80" alt="Hakka Noodles Bowl" />
+              <span class="badge-offer">BUY 1 GET 1</span>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>Wok &amp; Roll Express</h3>
+                <span class="rating">★ 4.2</span>
+              </div>
+              <p class="cuisine">Asian • Hakka Noodles • Dim Sum</p>
+              <div class="card-footer">
+                <span>30–40 min • ₹400 for two</span>
+                <button type="button" class="add-btn" data-item="Chilli Garlic Noodles">Add +</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card-query-wrapper">
+          <article class="restaurant-card" data-category="Healthy" data-name="GreenBowl Kitchen Quinoa Avocado Salad Bowl">
+            <div class="card-img-wrap">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="Healthy Grain and Veggie Bowl" />
+              <span class="badge-offer">TOP RATED</span>
+            </div>
+            <div class="card-content">
+              <div class="card-top">
+                <h3>GreenBowl Kitchen</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p class="cuisine">Healthy • Grain Bowls • Salads</p>
+              <div class="card-footer">
+                <span>20–25 min • ₹350 for two</span>
+                <button type="button" class="add-btn" data-item="Avocado Quinoa Bowl">Add +</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cross-Device Testing Reference -->
+    <section id="testing-notes" class="container section-block">
+      <div class="testing-box">
+        <h2>Responsive Testing Breakpoints</h2>
+        <ul class="breakpoint-list">
+          <li><strong>Mobile (&lt; 640px):</strong> Single-column Grid, stacked nav row, vertical cards.</li>
+          <li><strong>Tablet (640px – 1023px):</strong> Inline Flexbox nav, 2-column Grid.</li>
+          <li><strong>Desktop (&ge; 1024px):</strong> 3-column Grid; cards with inline-size &ge; 430px switch to horizontal split via <code>@container</code>.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 QuickBite • Lab 3 Responsive Grid &amp; Flexbox</p>
+      <p id="statusToast" role="status" aria-live="polite"></p>
+    </div>
+  </footer>
+
+  <script src="experiment_3.js"></script>
+</body>
+</html>
